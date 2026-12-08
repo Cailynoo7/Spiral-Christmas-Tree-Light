@@ -1,5 +1,5 @@
 {
-  "current_version": "v6",
+  "current_version": "v7",
   "policy": "每次用户可见更新完成后版本号递增，修复同一更新内的构建问题不单独递增。",
   "versions": [
     {
@@ -59,6 +59,19 @@
       ],
       "cover": "product/gallery/cover-v6.png",
       "source_archive": "product/references/versions/v6-source.zip"
+    },
+    {
+      "version": "v7",
+      "cad_revision": "1fd38bde86fa66f5367466b41c9f61f85982b7a52115dafa098b929788a7b2b3",
+      "description": "v7：以实际CAD右视图为基准，水平旋转90度生成4:3暖白亮灯封面，沿用暖色深背景氛围；CAD几何不变。",
+      "variant_designs": [
+        {
+          "design_id": "v1-original-tip",
+          "cad_revision": "68673d1ce03465de2e1fe2906660858fd0519980a23cd9fb5dfdc534139fa288"
+        }
+      ],
+      "cover": "product/gallery/cover-v7.png",
+      "source_archive": "product/references/versions/v7-source.zip"
     }
   ]
 }

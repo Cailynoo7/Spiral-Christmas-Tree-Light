@@ -100,6 +100,13 @@
       "share": false
     },
     {
+      "file": "generated/exec-8513e73f-0c64-43d7-9721-4df691d2bc36.png",
+      "sha256": "4298637dbe60542d9048c90767916b2f3a5b6f72ccec9ca93203cb52786e5b8d",
+      "bytes": 1594707,
+      "addedAt": "2026-12-08T03:55:47.386Z",
+      "share": false
+    },
+    {
       "file": "generated/exec-b8a8e6da-74db-4674-afd4-21b81d6b2220.png",
       "sha256": "d72e4d188c12de9d810cebd209eb46ddf365dfa6e75f0809680613f5f30653c8",
       "bytes": 1612237,
@@ -181,6 +188,13 @@
       "sha256": "ad7ce8821c3ea79ed46463ef9ede859f17a6f49ba4854efcf033e719091b66c4",
       "bytes": 1423334,
       "addedAt": "2026-12-07T14:18:38.615Z",
+      "share": false
+    },
+    {
+      "file": "versions/v7-source.zip",
+      "sha256": "7704e3345d2f7c57be7c8227fd0a3f2db334d4a6337d0f03f9b3a5065a67d618",
+      "bytes": 1398085,
+      "addedAt": "2026-12-08T03:55:47.390Z",
       "share": false
     }
   ]

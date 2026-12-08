@@ -1,6 +1,6 @@
 {
-  "version": "v6",
-  "image": "product/gallery/cover-v6.png",
+  "version": "v7",
+  "image": "product/gallery/cover-v7.png",
   "width_px": 1448,
   "height_px": 1086,
   "aspect_ratio": "4:3",
@@ -8,8 +8,9 @@
   "source": "user",
   "type": "generated lighting-effect visualization based on committed CAD",
   "cad_revision": "1fd38bde86fa66f5367466b41c9f61f85982b7a52115dafa098b929788a7b2b3",
-  "sha256": "d72e4d188c12de9d810cebd209eb46ddf365dfa6e75f0809680613f5f30653c8",
-  "geometry_reference_view": "front",
-  "geometry_reference_render": ".work/cache/cad-workbench/designs/spiral-tree/observations/1fd38bde86fa66f5367466b41c9f61f85982b7a52115dafa098b929788a7b2b3/look-e4c4173c57119bfb9009d3a8/workbench_front.png",
-  "previous_atmosphere_reference": "product/gallery/cover-v5.png"
+  "sha256": "4298637dbe60542d9048c90767916b2f3a5b6f72ccec9ca93203cb52786e5b8d",
+  "geometry_reference_view": "right",
+  "geometry_reference_render": ".work/cache/cad-workbench/designs/spiral-tree/observations/1fd38bde86fa66f5367466b41c9f61f85982b7a52115dafa098b929788a7b2b3/look-284dbf5dbaef4d8ee01003b2/workbench_right.png",
+  "previous_atmosphere_reference": "product/gallery/cover-v6.png",
+  "horizontal_camera_change_deg": 90
 }
