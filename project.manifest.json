@@ -1,0 +1,13 @@
+{
+  "formatVersion": 4,
+  "name": "螺旋圣诞树灯",
+  "title": "Spiral Christmas Tree Light",
+  "summary": "A spiral Christmas tree light that adds a warm, festive glow to your holiday decor with its unique swirling tree shape.",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "QY G"
+    }
+  ],
+  "artifacts": "rebuild"
+}

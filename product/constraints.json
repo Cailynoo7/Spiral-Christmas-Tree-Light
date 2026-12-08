@@ -1,0 +1,128 @@
+{
+  "stage": "geometry_revision",
+  "units": "mm",
+  "target_height_mm": 317.20239621650256,
+  "scale_factor": 0.832042117022246,
+  "base": {
+    "diameter_mm": 91.52463287244706,
+    "height_mm": 19.969010808533902,
+    "wall_mm": 3
+  },
+  "spiral_section": {
+    "shape": "square hollow",
+    "outer_mm": [
+      13.312673872355935,
+      13.312673872355935
+    ],
+    "wall_mm": 1.2
+  },
+  "tube_joint": {
+    "insertion_length_mm": 5,
+    "main_clearance_per_side_mm": 0.3,
+    "minimum_root_lumen_mm": 6.4
+  },
+  "power": {
+    "input_v": 5,
+    "battery": false,
+    "charging": false,
+    "light_budget_w": 1.5,
+    "switch_contact_rating_a": 0.5
+  },
+  "usb_inlet": {
+    "model": "CYX-H141P6B",
+    "flange_mm": [
+      20,
+      6.72,
+      1.6
+    ],
+    "depth_mm": 14.35,
+    "source_url": "https://cyxdz.com/upload/files/product/store_1/20260911/17890913966162205.pdf"
+  },
+  "switch": {
+    "model": "SS-12D00-G3",
+    "body_mm": [
+      8.8,
+      3.9,
+      3.5
+    ],
+    "travel_mm": 2,
+    "source_url": "https://datasheet.lcsc.com/datasheet/pdf/7357551f1ab94cd5763cc9d7033faef8.pdf?productCode=C22355741"
+  },
+  "usb_driver_fit_budget_mm": [
+    16,
+    45,
+    8.5
+  ],
+  "source": "default",
+  "notes": [
+    "Outer visible tree and disc scale; wall thickness, hardware and fit clearances retain manufacturing dimensions.",
+    "Driver budget is not a verified light-string SKU."
+  ],
+  "measured_xy_envelope_mm": [
+    168.77638053250678,
+    174.90809305997146
+  ],
+  "top_ball": {
+    "diameter_mm": 36,
+    "wall_mm": 1.2,
+    "trim_path_mm": 12,
+    "tip_bore_mm": 3.999997102228843,
+    "actual_tip_insertion_mm": 6,
+    "side_window": false,
+    "contour_fit_clearance_per_side_mm": 0.3,
+    "assembly_motion": "curved insertion with rotation"
+  },
+  "light_geometry": {
+    "max_candidate_strip_width_mm": 3,
+    "max_candidate_thickness_mm": 1.5,
+    "target_lighted_run_mm": 1400,
+    "target_unlit_lead_mm": 150,
+    "flexibility_confirmed_by": "user"
+  },
+  "validation": {
+    "revision": "1fd38bde86fa66f5367466b41c9f61f85982b7a52115dafa098b929788a7b2b3",
+    "scope": "contour fit and curved assembly path only; not full printing or electrical qualification",
+    "published_object_overlap_pairs": 0,
+    "ribbon_probe_mm": [
+      3,
+      1.5
+    ],
+    "ribbon_probe_overlap_mm3": 0,
+    "path_length_mm": 21.284,
+    "path_turned_deg": 84.41,
+    "path_min_clearance_mm": 0.2447,
+    "path_step_mm": 0.1,
+    "path_mesh_tolerance_mm": 0.02
+  },
+  "v1_tip_variant": {
+    "design_id": "v1-original-tip",
+    "object_id": "tip_v1_original",
+    "cad_revision": "68673d1ce03465de2e1fe2906660858fd0519980a23cd9fb5dfdc534139fa288",
+    "main_lamp_geometry_unchanged": true,
+    "mutually_exclusive_with": "spiral-tree:seg_32",
+    "position_mm": [
+      0,
+      0,
+      0
+    ],
+    "rotation_deg": [
+      0,
+      0,
+      0
+    ],
+    "bbox_min_mm": [
+      -5.869616453554701,
+      -6.822652859641146,
+      259.4121410967319
+    ],
+    "bbox_max_mm": [
+      18.055350654938735,
+      11.821756304318933,
+      300.0000000167868
+    ],
+    "volume_mm3": 1480.3848303319137,
+    "source_archive_sha256": "89a44883e6c2b3bded4a29bc3cdd092dd7684a4acd03d11119b14f994b0c588b",
+    "intentional_variant_overlay": true,
+    "v1_dimensions_independent_of_future_lamp_parameters": true
+  }
+}

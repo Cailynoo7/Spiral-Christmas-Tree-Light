@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "bom_ready": false,
+  "items": [
+    {
+      "id": "light",
+      "role": "light",
+      "name": "3mm宽5V单色暖白柔性灯条候选，厚度目标≤1.5mm，约1.4m布置段，功率设计预算≤1.5W，型号待核实",
+      "quantity": 1,
+      "source": "default",
+      "procurement_status": "external_procurement_required",
+      "required_user_evidence": [],
+      "supply_risk": "Flexibility accepted from user-provided information. Final SKU, voltage, thickness, cut interval, total power and enclosed temperature remain unverified.",
+      "selection_reason": "采购优先目标为3mm宽光带/柔性灯条，具体型号待核实；暂不采用5mm灯条。",
+      "flexibility_confirmation": {
+        "value": "用户已找到可随意扭转的软灯带，弯曲能力按用户确认采用，不再作为待解决项；型号、电压、功率、厚度与裁剪间距另行核实。",
+        "source": "user"
+      }
+    },
+    {
+      "id": "switch",
+      "role": "control",
+      "name": "SOFNG SS-12D00-G3 SPDT拨动开关",
+      "quantity": 1,
+      "source": "default",
+      "manufacturer": "SOFNG(硕方)",
+      "part_number": "SS-12D00-G3",
+      "lcsc_code": "C22355741",
+      "supplier": "LCSC",
+      "stock": 19293,
+      "product_url": "https://item.szlcsc.com/23787622.html",
+      "source_url": "https://datasheet.lcsc.com/datasheet/pdf/7357551f1ab94cd5763cc9d7033faef8.pdf?productCode=C22355741",
+      "image_url": "https://assets.lcsc.com/images/lcsc/900x900/20240831_SOFNG-SS-12D00-G3_C22355741_front.jpg",
+      "assembly": {
+        "population": "not_mounted",
+        "method": "manual"
+      },
+      "supply_risk": "Rated0.5A/24VDC. Now switches the5V lamp positive directly, design load0.3A max at1.5W. One side terminal is NC; insulate it."
+    },
+    {
+      "id": "usb_inlet",
+      "role": "power_input",
+      "name": "创益讯 CYX-H141P6B Type-C固定板母座，双5.1kΩ电阻款",
+      "manufacturer": "创益讯",
+      "part_number": "CYX-H141P6B",
+      "quantity": 1,
+      "source": "default",
+      "product_url": "https://cyxdz.com/home/product/detail/id/66.html",
+      "source_url": "https://cyxdz.com/upload/files/product/store_1/20260911/17890913966162205.pdf",
+      "procurement_status": "external_procurement_required",
+      "required_user_evidence": []
+    },
+    {
+      "id": "usb_supply",
+      "role": "power_input",
+      "name": "固定5V/1A或以上USB电源适配器及Type-C线",
+      "quantity": 1,
+      "source": "default"
+    },
+    {
+      "id": "usb_light_tail",
+      "role": "cable",
+      "name": "USB-A母座红黑两芯电源线，保留原灯USB头与驱动后包络≤45×16×8.5mm",
+      "quantity": 1,
+      "source": "default"
+    },
+    {
+      "id": "dc_input_wire",
+      "role": "cable",
+      "name": "24–26AWG红黑软线与热缩管，Type-C→机械开关→USB母座，约100mm/根",
+      "quantity": 1,
+      "source": "default"
+    },
+    {
+      "id": "lid_screws",
+      "role": "fastener",
+      "name": "M2.5-0.45×8mm ISO7046不锈钢十字沉头机牙螺钉",
+      "quantity": 2,
+      "source": "default"
+    },
+    {
+      "id": "usb_ties",
+      "role": "hardware",
+      "name": "2.5mm宽软尼龙扎带，松束USB连接头及原装驱动",
+      "quantity": 2,
+      "source": "default"
+    },
+    {
+      "id": "printed_top_ball",
+      "role": "enclosure",
+      "name": "v3 PETG hollow globe,36mm OD,1.2mm wall,matched curved square tip opening",
+      "quantity": 1,
+      "source": "default",
+      "selection_reason": "球口按原树尖端的曲率、方形截面和圆角贴合，保留必要打印间隙，不改变树身、球径或整体高度。"
+    },
+    {
+      "id": "top_ball_adhesive",
+      "role": "hardware",
+      "name": "适配PETG的透明中性胶，小包装，先做附着力试片",
+      "quantity": 1,
+      "source": "default",
+      "selection_reason": "Optional small retaining dots after contour-fit trial; avoid blocking the4mm light channel."
+    },
+    {
+      "id": "printed_v1_tip_variant",
+      "role": "enclosure",
+      "name": "v1 原版完整尖端",
+      "quantity": 1,
+      "source": "user",
+      "optional": true,
+      "selection_reason": "保留v1原版完整尖端为独立可导出模型，恢复原始坐标，与当前加球版并存；两者是互斥版本，不共同装配。",
+      "mutually_exclusive_with": "spiral-tree:seg_32",
+      "cad_design_id": "v1-original-tip"
+    }
+  ],
+  "unresolved_items": [
+    "Final3mm soft-strip identity, voltage, thickness, cut pitch, input/driver envelope, power and temperature verification."
+  ],
+  "supply_risks": [
+    "No charging/battery components remain. User did not adopt the previously offered3W option.",
+    "Generic light-string acceptance envelope is not a measured supplier product."
+  ]
+}

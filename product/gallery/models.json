@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "models": [
+    {
+      "file": "models/assembly.glb",
+      "design": "assembly",
+      "title": "Assembly"
+    }
+  ]
+}

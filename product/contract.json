@@ -1,0 +1,85 @@
+{
+  "version": 2,
+  "artifact_level": "assembly",
+  "deliverable_intent": "printable_part",
+  "summary": "v4 retains v3 lamp and adds independently exportable original v1 tip at its original coordinates; mutually exclusive overlay, not assembled together.",
+  "required_interfaces": [
+    {
+      "id": "tube_joint",
+      "kind": "internal_fit",
+      "description": "隐藏中空插接套及连续灯线通道",
+      "source": "user_requested",
+      "required": true
+    },
+    {
+      "id": "power_control",
+      "kind": "internal_fit",
+      "description": "标准Type-C入口、机械亮灯开关、完整USB灯串驱动与线缆的安装检修；无电池及充电板",
+      "source": "user_requested",
+      "required": true
+    },
+    {
+      "id": "top_ball_socket",
+      "kind": "internal_fit",
+      "description": "球口按原树尖端的曲率、方形截面和圆角贴合，保留必要打印间隙，不改变树身、球径或整体高度。",
+      "source": "user_requested",
+      "required": true
+    }
+  ],
+  "external_references": [
+    {
+      "id": "reference_photo",
+      "source": "user_requested",
+      "description": "用户参考图",
+      "path": "product/references/uploads/20261207T082651151Z-1-2026-12-07-16-03-08.jpg"
+    },
+    {
+      "id": "refined_reference",
+      "source": "user_requested",
+      "description": "本次整体比例与结构细调参考图；正方形截面以用户文字为准",
+      "path": "product/references/uploads/20261207T091828733Z-1-image.jpg"
+    }
+  ],
+  "assembly_story": {
+    "installation": "Thread the light string through the square stem and alternating square segments, then test-fit and bond the hidden sleeves. No separate round elbow.",
+    "maintenance": "底盖拆开可接近电路空间；管段胶合后不作为频繁拆装件。",
+    "user_access": [
+      "背面Type-C",
+      "前侧上表面开关",
+      "底部检修盖"
+    ]
+  },
+  "cad": {
+    "requirement": "required",
+    "designs": [
+      {
+        "role": "lamp",
+        "design_id": "spiral-tree",
+        "description": "球口按原树尖端的曲率、方形截面和圆角贴合，保留必要打印间隙，不改变树身、球径或整体高度。",
+        "delivery_target": "printable_part",
+        "interface_ids": [
+          "tube_joint",
+          "power_control",
+          "top_ball_socket"
+        ],
+        "reference_ids": [
+          "reference_photo",
+          "refined_reference"
+        ]
+      },
+      {
+        "role": "v1_tip_variant",
+        "design_id": "v1-original-tip",
+        "description": "保留v1原版完整尖端为独立可导出模型，恢复原始坐标，与当前加球版并存；两者是互斥版本，不共同装配。",
+        "delivery_target": "printable_part",
+        "interface_ids": [
+          "tube_joint"
+        ],
+        "reference_ids": [
+          "refined_reference"
+        ]
+      }
+    ]
+  },
+  "open_questions": []
+}

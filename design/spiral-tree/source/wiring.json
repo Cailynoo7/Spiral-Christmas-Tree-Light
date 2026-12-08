@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "parts": [
+    {
+      "ref": "light",
+      "name": "3mm宽5V单色暖白柔性灯条候选，厚度目标≤1.5mm，约1.4m布置段，功率设计预算≤1.5W，型号待核实",
+      "quantity": 1
+    },
+    {
+      "ref": "switch",
+      "name": "SOFNG SS-12D00-G3 SPDT拨动开关",
+      "quantity": 1
+    },
+    {
+      "ref": "usb_inlet",
+      "name": "创益讯 CYX-H141P6B Type-C固定板母座，双5.1kΩ电阻款",
+      "quantity": 1
+    },
+    {
+      "ref": "usb_supply",
+      "name": "固定5V/1A或以上USB电源适配器及Type-C线",
+      "quantity": 1
+    },
+    {
+      "ref": "usb_light_tail",
+      "name": "USB-A母座红黑两芯电源线，保留原灯USB头与驱动后包络≤45×16×8.5mm",
+      "quantity": 1
+    },
+    {
+      "ref": "dc_input_wire",
+      "name": "24–26AWG红黑软线与热缩管，Type-C→机械开关→USB母座，约100mm/根",
+      "quantity": 1
+    },
+    {
+      "ref": "lid_screws",
+      "name": "M2.5-0.45×8mm ISO7046不锈钢十字沉头机牙螺钉",
+      "quantity": 2
+    },
+    {
+      "ref": "usb_ties",
+      "name": "2.5mm nylon cable ties for original USB light input",
+      "quantity": 2
+    }
+  ],
+  "connections": [
+    {
+      "from": {
+        "part": "usb_inlet",
+        "pin": "V"
+      },
+      "to": {
+        "part": "switch",
+        "pin": "1"
+      },
+      "bus": "power",
+      "via": "solder",
+      "evidence": [
+        "https://cyxdz.com/upload/files/product/store_1/20260911/17890913966162205.pdf",
+        "https://datasheet.lcsc.com/datasheet/pdf/7357551f1ab94cd5763cc9d7033faef8.pdf?productCode=C22355741"
+      ],
+      "notes": "Fixed5V to one side throw; the opposite throw is NC and insulated."
+    },
+    {
+      "from": {
+        "part": "switch",
+        "pin": "2_COM"
+      },
+      "to": {
+        "part": "usb_light_tail",
+        "pin": "VBUS"
+      },
+      "bus": "power",
+      "via": "solder",
+      "evidence": [
+        "https://datasheet.lcsc.com/datasheet/pdf/7357551f1ab94cd5763cc9d7033faef8.pdf?productCode=C22355741"
+      ],
+      "notes": "Centre common feeds USB socket positive; max design0.3A."
+    },
+    {
+      "from": {
+        "part": "usb_inlet",
+        "pin": "G"
+      },
+      "to": {
+        "part": "usb_light_tail",
+        "pin": "GND"
+      },
+      "bus": "power",
+      "via": "solder",
+      "evidence": [
+        "https://cyxdz.com/upload/files/product/store_1/20260911/17890913966162205.pdf"
+      ]
+    },
+    {
+      "from": {
+        "part": "usb_light_tail",
+        "pin": "USB_A"
+      },
+      "to": {
+        "part": "light",
+        "pin": "USB_A"
+      },
+      "bus": "usb",
+      "via": "other",
+      "evidence": [
+        "https://cyxdz.com/upload/files/product/store_1/20260911/17890913966162205.pdf"
+      ],
+      "notes": "Keep complete USB light input/driver; no direct5V to unknown bare LED wires."
+    }
+  ]
+}

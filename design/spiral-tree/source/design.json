@@ -1,0 +1,2074 @@
+{
+  "schemaVersion": 1,
+  "units": "mm",
+  "coordinateFrame": "makit-world-z-up",
+  "targets": [
+    {
+      "id": "base",
+      "label": "base",
+      "cells": [
+        {
+          "id": "base",
+          "target": "base",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/base/000-base.py",
+          "sha256": "82deca273146176a8c594e7d8978c3a358947f86f0b05b7985b2e97782e3524e"
+        }
+      ],
+      "dependencies": []
+    },
+    {
+      "id": "segment_1",
+      "label": "segment_1",
+      "cells": [
+        {
+          "id": "segment_1",
+          "target": "segment_1",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_1/000-segment_1.py",
+          "sha256": "1615dd837dba9bff7f93b2caef9e01c732143834560a12745cc9427d3d331d5c"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_2",
+      "label": "segment_2",
+      "cells": [
+        {
+          "id": "segment_2",
+          "target": "segment_2",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_2/000-segment_2.py",
+          "sha256": "16b76c514dae32a6decf9ac25a804b31abc929a5c4752f6c28060452ec6a0310"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_3",
+      "label": "segment_3",
+      "cells": [
+        {
+          "id": "segment_3",
+          "target": "segment_3",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_3/000-segment_3.py",
+          "sha256": "98bd3233d716772c25a4f7abac3a2cc35d098c560f712f15a2ba5f7fa33baf37"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_4",
+      "label": "segment_4",
+      "cells": [
+        {
+          "id": "segment_4",
+          "target": "segment_4",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_4/000-segment_4.py",
+          "sha256": "5a6ba585b853dc50cbd12acdd3f047b9888526644e6179fead983d8f7ccdf9d3"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_5",
+      "label": "segment_5",
+      "cells": [
+        {
+          "id": "segment_5",
+          "target": "segment_5",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_5/000-segment_5.py",
+          "sha256": "2baec0e939061eade06e1e4748efbba218883ce92290d9faa5839a60e0f1bb4c"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_6",
+      "label": "segment_6",
+      "cells": [
+        {
+          "id": "segment_6",
+          "target": "segment_6",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_6/000-segment_6.py",
+          "sha256": "c6c09bac8d983bc57120078f8a7a2db788844294899e100c0bc5079ec848a30b"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_7",
+      "label": "segment_7",
+      "cells": [
+        {
+          "id": "segment_7",
+          "target": "segment_7",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_7/000-segment_7.py",
+          "sha256": "8b0701edefc6dfb0a871eb84fc720c85ff26b79056d920f4cbe3e734c917a2c0"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_8",
+      "label": "segment_8",
+      "cells": [
+        {
+          "id": "segment_8",
+          "target": "segment_8",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_8/000-segment_8.py",
+          "sha256": "e09a0733db5e75a18512ba6bb99f799ac0fdeae3a9a3e28af4d872b7a485784d"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_9",
+      "label": "segment_9",
+      "cells": [
+        {
+          "id": "segment_9",
+          "target": "segment_9",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_9/000-segment_9.py",
+          "sha256": "bd9f6f0fe5d627c5d1570b8874a3f9d2736f57ec5323ab0debc5b0f836279b56"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_10",
+      "label": "segment_10",
+      "cells": [
+        {
+          "id": "segment_10",
+          "target": "segment_10",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_10/000-segment_10.py",
+          "sha256": "b51226fb79d2e3713ae1a523f2aa9ec5f638479301f79e149d682362bd5f4356"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_11",
+      "label": "segment_11",
+      "cells": [
+        {
+          "id": "segment_11",
+          "target": "segment_11",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_11/000-segment_11.py",
+          "sha256": "47e543551331a0c506cdf6f454a0c6c6f9a0450b61b0f832ba8b0ce12b26f637"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_12",
+      "label": "segment_12",
+      "cells": [
+        {
+          "id": "segment_12",
+          "target": "segment_12",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_12/000-segment_12.py",
+          "sha256": "455aefffd948e99e6b0a20293fe4d937ee019fae29bbb2dbde909640be127891"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_13",
+      "label": "segment_13",
+      "cells": [
+        {
+          "id": "segment_13",
+          "target": "segment_13",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_13/000-segment_13.py",
+          "sha256": "c0551d0f154dd63d8d281e621f1e387427ceca2e8324b8d90118a01342afa37c"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_14",
+      "label": "segment_14",
+      "cells": [
+        {
+          "id": "segment_14",
+          "target": "segment_14",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_14/000-segment_14.py",
+          "sha256": "417c605e30aec76e051cfedf89964a1150bbbcc379861e4e4c4324809df0da20"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_15",
+      "label": "segment_15",
+      "cells": [
+        {
+          "id": "segment_15",
+          "target": "segment_15",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_15/000-segment_15.py",
+          "sha256": "2a28ae51d98cc81699c4779a841e5790d20122f9eb8630af85e04a29c0b8d6ed"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_16",
+      "label": "segment_16",
+      "cells": [
+        {
+          "id": "segment_16",
+          "target": "segment_16",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_16/000-segment_16.py",
+          "sha256": "2a749665d7b7b261980c234aa394ca78d6d107215a6d876a534b910453c63716"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_17",
+      "label": "segment_17",
+      "cells": [
+        {
+          "id": "segment_17",
+          "target": "segment_17",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_17/000-segment_17.py",
+          "sha256": "c597b9f003a5a0464d4687a995a0cbf44f980487c0243934bd0ab4e057ce0589"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_18",
+      "label": "segment_18",
+      "cells": [
+        {
+          "id": "segment_18",
+          "target": "segment_18",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_18/000-segment_18.py",
+          "sha256": "d790953812be07baf01a026ce78c2360b4efb7ce883a8aa37ee8a75620fdbb99"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_19",
+      "label": "segment_19",
+      "cells": [
+        {
+          "id": "segment_19",
+          "target": "segment_19",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_19/000-segment_19.py",
+          "sha256": "45b65a4166850b1a95509b6607e1a100a7c5019723ffc02c11d30d83d11a91b9"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_20",
+      "label": "segment_20",
+      "cells": [
+        {
+          "id": "segment_20",
+          "target": "segment_20",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_20/000-segment_20.py",
+          "sha256": "d3cdfb112579b91ed33c19d90a8021abee8bd2a4bf2ad9ecfdd9f86d57e692cc"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_21",
+      "label": "segment_21",
+      "cells": [
+        {
+          "id": "segment_21",
+          "target": "segment_21",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_21/000-segment_21.py",
+          "sha256": "a560c9657c61e64c0dc54ab74d5c1eb2d3a66ff43bb4ed7c5a5b60e3040fd9d0"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_22",
+      "label": "segment_22",
+      "cells": [
+        {
+          "id": "segment_22",
+          "target": "segment_22",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_22/000-segment_22.py",
+          "sha256": "344359f4abd68e4ac4797ae6dbbfe50da4398a617213d7ed916ca1a51445453e"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_23",
+      "label": "segment_23",
+      "cells": [
+        {
+          "id": "segment_23",
+          "target": "segment_23",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_23/000-segment_23.py",
+          "sha256": "516cd1700919cdf1048147997d30c0999b124cf5b4cbbb94a3b635eecb5ece82"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_24",
+      "label": "segment_24",
+      "cells": [
+        {
+          "id": "segment_24",
+          "target": "segment_24",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_24/000-segment_24.py",
+          "sha256": "d4ca2ef2175ec785796ad42884e8b82adfd1e9f70a9065ba8c9b225d27d8125e"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_25",
+      "label": "segment_25",
+      "cells": [
+        {
+          "id": "segment_25",
+          "target": "segment_25",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_25/000-segment_25.py",
+          "sha256": "08f200ece352c0d6db8b8d58d343f6e95cc7dffb73f002eef9649a11485b6e1d"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_26",
+      "label": "segment_26",
+      "cells": [
+        {
+          "id": "segment_26",
+          "target": "segment_26",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_26/000-segment_26.py",
+          "sha256": "a94e163dbcfd7b4147d1402a58f3c9967213cfd358a309f42faf91dc8e634465"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_27",
+      "label": "segment_27",
+      "cells": [
+        {
+          "id": "segment_27",
+          "target": "segment_27",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_27/000-segment_27.py",
+          "sha256": "92022afa457c08f4520d8cf120af256cbcb5a413d7374fbcf14013cbce5e30ff"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_28",
+      "label": "segment_28",
+      "cells": [
+        {
+          "id": "segment_28",
+          "target": "segment_28",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_28/000-segment_28.py",
+          "sha256": "11c4c210370868ee3cc71088fe6c477f994429412d0a910842257dae56f6bd29"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_29",
+      "label": "segment_29",
+      "cells": [
+        {
+          "id": "segment_29",
+          "target": "segment_29",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_29/000-segment_29.py",
+          "sha256": "485b8b7426867964470381756e66e33d8f8de9cece69dbad27ffbc782fb75beb"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_30",
+      "label": "segment_30",
+      "cells": [
+        {
+          "id": "segment_30",
+          "target": "segment_30",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_30/000-segment_30.py",
+          "sha256": "f25709c02cd3dccb07be2a15bb7656729ce499f0c598341bbf1b1a830bcc685d"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_31",
+      "label": "segment_31",
+      "cells": [
+        {
+          "id": "segment_31",
+          "target": "segment_31",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_31/000-segment_31.py",
+          "sha256": "6e3fd1aa253054863cb0232465fed9b40cc5ac65f42feb67566c24378bfc73bb"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "segment_32",
+      "label": "segment_32",
+      "cells": [
+        {
+          "id": "segment_32",
+          "target": "segment_32",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/segment_32/000-segment_32.py",
+          "sha256": "c60b39cb223066ab6663265a7d955b26e785fb2f0ca80e27311a925173b6a2a3"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "root",
+      "label": "root",
+      "cells": [
+        {
+          "id": "root",
+          "target": "root",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/root/000-root.py",
+          "sha256": "52172ebaa3bde82961e98d7eefdfb0253731e7170f1d6505c9a630768aadc771"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "lid",
+      "label": "lid",
+      "cells": [
+        {
+          "id": "lid",
+          "target": "lid",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/lid/000-lid.py",
+          "sha256": "dcdbabe5c64d3fe6e2d4e686d8155b106af149422a554da66fd278b3c718632b"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "button",
+      "label": "button",
+      "cells": [
+        {
+          "id": "button",
+          "target": "button",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/button/000-button.py",
+          "sha256": "b74e2c68d422960e70b4fc1f912197c342e119e20105204b1db2a719e3e171a6"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "stem_white",
+      "label": "stem_white",
+      "cells": [
+        {
+          "id": "stem_white",
+          "target": "stem_white",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/stem_white/000-stem_white.py",
+          "sha256": "4c688b778869b621848a2208bb40e8dfc2e227f3517a86256ebfa4814b78a6ef"
+        }
+      ],
+      "dependencies": [
+        "base"
+      ]
+    },
+    {
+      "id": "top_ball",
+      "label": "top_ball",
+      "cells": [
+        {
+          "id": "top_ball",
+          "target": "top_ball",
+          "order": 0,
+          "path": "design/spiral-tree/source/parts/top_ball/000-top_ball.py",
+          "sha256": "7bb71f8d03a3b13ba936783cf22134a83445c9275bbda78a5427fd76c19ec6a8"
+        }
+      ],
+      "dependencies": [
+        "base",
+        "segment_32"
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "id": "base",
+      "target": "base",
+      "label": "30cm插电版圆盘底座",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0,
+        -1
+      ],
+      "kind": "generated",
+      "shapeHash": "f438d41380b88dae4f87742cfb37ee40278bc09331e57b5a1fe6f0658b598def",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "base_screw_1",
+      "target": "base",
+      "label": "底盖螺钉 M2.5",
+      "material": "stainless_steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "a09e643c11ba54f295a4470cf2f2d8ef0066bf6ca07a4c0f9a0da2a040bac0b1",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "base_screw_2",
+      "target": "base",
+      "label": "底盖螺钉 M2.5",
+      "material": "stainless_steel",
+      "role": "fastener",
+      "kind": "generated",
+      "shapeHash": "34a4e1b1747a6eac1aa75f6f592ef47a39e7497d379202e3505ee8ead0e06f69",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_01",
+      "target": "segment_1",
+      "label": "红色连续方管 1",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0.002552,
+        0.003649,
+        0.99999
+      ],
+      "kind": "generated",
+      "shapeHash": "96335539663a185ba245b3d04d50bb2713110110bb91675782d4f20eb108d868",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_02",
+      "target": "segment_2",
+      "label": "白色连续方管 2",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0.425594,
+        0.870338,
+        0.247754
+      ],
+      "kind": "generated",
+      "shapeHash": "3da3c90e9f29ec13328fede824418966bccf242f2c5b7539320b78f636d8662d",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_03",
+      "target": "segment_3",
+      "label": "红色连续方管 3",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        -0.16027,
+        0.98629,
+        0.03932
+      ],
+      "kind": "generated",
+      "shapeHash": "bf311d6794fb509e30285c1b58fbdaac5730f2ea016dc78cd9a13f5bb50cf1fc",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_04",
+      "target": "segment_4",
+      "label": "白色连续方管 4",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        -0.994137,
+        -0.103095,
+        0.032613
+      ],
+      "kind": "generated",
+      "shapeHash": "4fa3e9ef6b814657a3b950c3f392b585c89894ebd6505dc05e9a0f0cacacb236",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_05",
+      "target": "segment_5",
+      "label": "红管段 05",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        -0.814038,
+        -0.578552,
+        0.051178
+      ],
+      "kind": "generated",
+      "shapeHash": "a36e4f71fae060434cd7a6ae30b828304e11b299ac2db10d73e3959ec225be41",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_06",
+      "target": "segment_6",
+      "label": "白管段 06",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        -0.422475,
+        -0.903833,
+        0.067821
+      ],
+      "kind": "generated",
+      "shapeHash": "698b83a0a008463603ea1366874ca326bfcc9a6871b40d6d44aff0f4ce712aba",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_07",
+      "target": "segment_7",
+      "label": "红管段 07",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0.080798,
+        -0.993296,
+        0.082673
+      ],
+      "kind": "generated",
+      "shapeHash": "277c5910a4bf4aae1fa8132fad304faa2256221e25c09deb081c4f0fac337e75",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_08",
+      "target": "segment_8",
+      "label": "白管段 08",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0.565263,
+        -0.819329,
+        0.095801
+      ],
+      "kind": "generated",
+      "shapeHash": "ab4502f2170da895f1e7164a5dd6a5d129edfbfe39957a6d05ce902604b1130b",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_09",
+      "target": "segment_9",
+      "label": "红管段 09",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0.900296,
+        -0.421871,
+        0.107201
+      ],
+      "kind": "generated",
+      "shapeHash": "b55e6c98e8465a059b87fa6854cc64eb9d75ed9bafa17fa56ec3285ba0db91d1",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_10",
+      "target": "segment_10",
+      "label": "白管段 10",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0.988395,
+        0.097119,
+        0.116804
+      ],
+      "kind": "generated",
+      "shapeHash": "17194c36d21e569b1ce187cb3b6ee2c09cf6ed004b72c37aa51205cc19efe82a",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_11",
+      "target": "segment_11",
+      "label": "红管段 11",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0.793974,
+        0.595074,
+        0.124467
+      ],
+      "kind": "generated",
+      "shapeHash": "8d4abbf945fdb410fd4c4281018adc632f419420cc55f92b895f7ad52bed8734",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_12",
+      "target": "segment_12",
+      "label": "白管段 12",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0.360111,
+        0.923813,
+        0.12996
+      ],
+      "kind": "generated",
+      "shapeHash": "8a86050b69d9f750a70666d6789fc969e7e2d3025cf527378abccd2b6b0b16b7",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_13",
+      "target": "segment_13",
+      "label": "红管段 13",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        -0.193606,
+        0.972029,
+        0.132952
+      ],
+      "kind": "generated",
+      "shapeHash": "43417196a0b48a5f8d3587311062550cfa8f6ba587d80328554779e9c4f12956",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_14",
+      "target": "segment_14",
+      "label": "白管段 14",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        -0.69628,
+        0.705342,
+        0.132989
+      ],
+      "kind": "generated",
+      "shapeHash": "57a241441dea6729d700b95c41aa0188d00b03ddec409f0f355f01d672b96eb4",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_15",
+      "target": "segment_15",
+      "label": "红管段 15",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        -0.973009,
+        0.191027,
+        0.12947
+      ],
+      "kind": "generated",
+      "shapeHash": "d13b2012c2f03509840712029e1bc46255df67b124d8e1f3c3dcd0455893dc97",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_16",
+      "target": "segment_16",
+      "label": "白管段 16",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        -0.904676,
+        -0.406471,
+        0.127841
+      ],
+      "kind": "generated",
+      "shapeHash": "07a7529ff7f6b7805069751b704d6049e54001e8967e4bc9c0483b365c0f20aa",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_17",
+      "target": "segment_17",
+      "label": "红管段 17",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        -0.486189,
+        -0.864177,
+        0.12969
+      ],
+      "kind": "generated",
+      "shapeHash": "7bdb20c55197d081eb455a1db1c7b47b7cca701d046f5f4c92ffbebdaaf1f704",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_18",
+      "target": "segment_18",
+      "label": "白管段 18",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0.143192,
+        -0.980855,
+        0.131985
+      ],
+      "kind": "generated",
+      "shapeHash": "dea8dd9fc028de56675bcc0c7db2f09639d15eec180e6662d147d0c3031264f2",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_19",
+      "target": "segment_19",
+      "label": "红管段 19",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0.728547,
+        -0.671598,
+        0.134818
+      ],
+      "kind": "generated",
+      "shapeHash": "089df46d34174f07abb306b28ed762cdf267d13893b7904de8ace166b6bd59ad",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_20",
+      "target": "segment_20",
+      "label": "白管段 20",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0.989701,
+        -0.036924,
+        0.138306
+      ],
+      "kind": "generated",
+      "shapeHash": "2903d1b4cd403e0efd639e2235c0f7dee7646700b10557bab8eeec7333eb5ee3",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_21",
+      "target": "segment_21",
+      "label": "红管段 21",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0.757148,
+        0.637488,
+        0.142604
+      ],
+      "kind": "generated",
+      "shapeHash": "d28ccb2ca74cefdc9465ce6e3d3a28a9f2622a56788e04f6b9f71b8d5829d940",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_22",
+      "target": "segment_22",
+      "label": "白管段 22",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0.09897,
+        0.984035,
+        0.147919
+      ],
+      "kind": "generated",
+      "shapeHash": "4b48d13486e54a3e2562417d190729b0aa9451b0ce32a155da5e3b8a2f7c1bc3",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_23",
+      "target": "segment_23",
+      "label": "红管段 23",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        -0.643369,
+        0.749798,
+        0.154532
+      ],
+      "kind": "generated",
+      "shapeHash": "72c2fb7348c782de3afd4585b1cae3b878d76e3824c9cb1936256bd24a5b1776",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_24",
+      "target": "segment_24",
+      "label": "白管段 24",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        -0.986626,
+        0.00717,
+        0.162843
+      ],
+      "kind": "generated",
+      "shapeHash": "5453e3a975dd1a7c60d3f07cbf230a055c6b6fbffe66dfdacc07aada81c73cd8",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_25",
+      "target": "segment_25",
+      "label": "红管段 25",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        -0.611904,
+        -0.771683,
+        0.173433
+      ],
+      "kind": "generated",
+      "shapeHash": "cdc8095038d3970d36e1f331006e98402fa8e08e428ca73b93f16af2f29f407b",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_26",
+      "target": "segment_26",
+      "label": "白管段 26",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0.291798,
+        -0.937984,
+        0.187189
+      ],
+      "kind": "generated",
+      "shapeHash": "a7c93324ffbc99e3ff6f2a31ea6ade4b5aeb266a10d6fde5ade7631d04932fb9",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_27",
+      "target": "segment_27",
+      "label": "红管段 27",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0.95565,
+        -0.21093,
+        0.20553
+      ],
+      "kind": "generated",
+      "shapeHash": "eace8bb6c9c440c341f62ce483b98723af82d60da6b6aa4bbafe6f4effd300f7",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_28",
+      "target": "segment_28",
+      "label": "白管段 28",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0.575803,
+        0.784308,
+        0.230895
+      ],
+      "kind": "generated",
+      "shapeHash": "b6973477a5fa9905d41e6ad6c89e48731df16df8bb1c381bdcdb7a629e825761",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_29",
+      "target": "segment_29",
+      "label": "红管段 29",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        -0.590862,
+        0.761005,
+        0.267869
+      ],
+      "kind": "generated",
+      "shapeHash": "c8b8e50ced5113289fcaa03ae4ec6f5ad0217595c0e20c62b89ae85d9fe514eb",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_30",
+      "target": "segment_30",
+      "label": "白管段 30",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0,
+        1
+      ],
+      "kind": "generated",
+      "shapeHash": "3562791a9dd4fe1409e92cb48fc55f18deb2e9c275f53a6570b53641e082f54e",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_31",
+      "target": "segment_31",
+      "label": "红管段 31",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0,
+        1
+      ],
+      "kind": "generated",
+      "shapeHash": "5b6b4742acfc9904898127bb09cd8d3230583ccdb76ca9d819fcfb6e5c93907f",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "seg_32",
+      "target": "segment_32",
+      "label": "v2原收尖截短贯通末段",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        -0.114099,
+        0.74691,
+        0.655063
+      ],
+      "kind": "generated",
+      "shapeHash": "b4f7e65935a41092ea8cc2afbd75dae90247d0c2e847b190ba8ca3c6add5b362",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "root",
+      "target": "root",
+      "label": "红色方形树干 下",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0,
+        1
+      ],
+      "kind": "generated",
+      "shapeHash": "7f9f069da627cacf14febfb257b9de77b081dc63ae84d64a72942cd2df5efb6a",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "lid",
+      "target": "lid",
+      "label": "插电版底盖及灯串驱动托槽",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0,
+        1
+      ],
+      "kind": "generated",
+      "shapeHash": "69cceee7becc453e902c0d38125858d6a4b8dff170519d84f40a1de83a1fe3bd",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "button",
+      "target": "button",
+      "label": "白色两档滑动开关帽",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0,
+        1
+      ],
+      "kind": "generated",
+      "shapeHash": "f4273fbe60dd4fc7614696fc8c41fa8d1f7dace9e306bbb0267bb3a8e3d404af",
+      "transform": {
+        "positionMm": [
+          -1,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "stem_white",
+      "target": "stem_white",
+      "label": "白色方形树干",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0,
+        0,
+        1
+      ],
+      "kind": "generated",
+      "shapeHash": "7e309bf1636d8849c85a712bfe0247c219f36b532fa36f996bd0eaf3427f610f",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    },
+    {
+      "id": "top_ball",
+      "target": "top_ball",
+      "label": "v3贴合原尖端的空心球",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        0,
+        -1,
+        0
+      ],
+      "kind": "generated",
+      "shapeHash": "8d12758bf5b4a40fceca2f7123096962b1c323da8c5e476ada9bb2c6352aa1ad",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    }
+  ],
+  "assets": [],
+  "fits": [],
+  "updatedAt": "2026-12-07T14:01:19.709Z",
+  "parameters": {
+    "base": {
+      "turns": 4.25,
+      "tube_wall": 1.2,
+      "joint_length": 5,
+      "joint_clearance": 0.3,
+      "base_wall": 3,
+      "spiral_phase_deg": 90,
+      "stem_blend_fraction": 0.12,
+      "usb_flange_clearance": 0.3,
+      "switch_slot_length": 5.9,
+      "switch_slot_width": 3.4,
+      "plug_lid_thickness_mm": 2,
+      "tree_body_reference_height_mm": 300
+    },
+    "segment_1": {
+      "segment_index": 0
+    },
+    "segment_2": {
+      "segment_index": 1
+    },
+    "segment_3": {
+      "segment_index": 2
+    },
+    "segment_4": {
+      "segment_index": 3
+    },
+    "segment_5": {
+      "segment_index": 4
+    },
+    "segment_6": {
+      "segment_index": 5
+    },
+    "segment_7": {
+      "segment_index": 6
+    },
+    "segment_8": {
+      "segment_index": 7
+    },
+    "segment_9": {
+      "segment_index": 8
+    },
+    "segment_10": {
+      "segment_index": 9
+    },
+    "segment_11": {
+      "segment_index": 10
+    },
+    "segment_12": {
+      "segment_index": 11
+    },
+    "segment_13": {
+      "segment_index": 12
+    },
+    "segment_14": {
+      "segment_index": 13
+    },
+    "segment_15": {
+      "segment_index": 14
+    },
+    "segment_16": {
+      "segment_index": 15
+    },
+    "segment_17": {
+      "segment_index": 16
+    },
+    "segment_18": {
+      "segment_index": 17
+    },
+    "segment_19": {
+      "segment_index": 18
+    },
+    "segment_20": {
+      "segment_index": 19
+    },
+    "segment_21": {
+      "segment_index": 20
+    },
+    "segment_22": {
+      "segment_index": 21
+    },
+    "segment_23": {
+      "segment_index": 22
+    },
+    "segment_24": {
+      "segment_index": 23
+    },
+    "segment_25": {
+      "segment_index": 24
+    },
+    "segment_26": {
+      "segment_index": 25
+    },
+    "segment_27": {
+      "segment_index": 26
+    },
+    "segment_28": {
+      "segment_index": 27
+    },
+    "segment_29": {
+      "segment_index": 28
+    },
+    "segment_30": {
+      "segment_index": 29
+    },
+    "segment_31": {
+      "segment_index": 30
+    },
+    "segment_32": {
+      "segment_index": 31,
+      "hidden_tip_trim_mm": 12
+    },
+    "root": {
+      "root_wall": 1.5,
+      "root_diameter": 12,
+      "root_bore": 6,
+      "root_clearance": 0.3
+    },
+    "lid": {
+      "usb_driver_bottom_z": 3,
+      "usb_driver_width": 16,
+      "usb_driver_length": 45,
+      "usb_driver_height": 8.5,
+      "driver_fit_gap": 0.6,
+      "driver_cradle_wall": 1.2
+    },
+    "button": {
+      "button_diameter": 10,
+      "button_height": 4,
+      "slider_cap_length": 6,
+      "slider_cap_width": 4,
+      "slider_cap_height": 1.2
+    },
+    "stem_white": {
+      "stem_length": 18,
+      "stem_seam_gap": 0.2,
+      "blend_extra_clearance": 0.25
+    },
+    "top_ball": {
+      "ball_diameter_mm": 36,
+      "ball_wall_mm": 1.2,
+      "trimmed_tip_insertion_mm": 6,
+      "contour_fit_clearance_mm": 0.3
+    }
+  }
+}

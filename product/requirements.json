@@ -1,0 +1,181 @@
+{
+  "requirements": {
+    "product_class": {
+      "value": "electronic",
+      "source": "user"
+    },
+    "design_direction": {
+      "value": "按第二张参考图：方形树干渐弯连续延伸到红白中空方管螺旋，首圈适度上升，小圆盘，顶端持续旋转收至中心轴",
+      "source": "user"
+    },
+    "power_input": {
+      "value": "底座Type-C仅插电使用，无内置电池和充电功能",
+      "source": "user"
+    },
+    "control": {
+      "value": "亮灯开关，按电路空间布置",
+      "source": "user"
+    },
+    "segment_joint": {
+      "value": "各色通心小管段，隐藏内插接头，灯线贯通",
+      "source": "user"
+    },
+    "apex": {
+      "value": "保留球外可见的原盘旋收尖，切除进入球内的过窄尖端部分，开口直接引光带进入同材质空心球，不开侧孔。",
+      "source": "user"
+    },
+    "dimensions_mm": {
+      "value": {
+        "height": 317.20239621650256,
+        "tree_diameter": 179.72109727680512,
+        "base_diameter": 91.52463287244706,
+        "base_height": 19.969010808533902,
+        "measured_xy_envelope_mm": [
+          168.77638053250678,
+          174.90809305997146
+        ]
+      },
+      "source": "default"
+    },
+    "tube_section_mm": {
+      "value": {
+        "width": 13.312673872355935,
+        "height": 13.312673872355935,
+        "wall": 1.2,
+        "outer_corner_radius": 0.49922527021334756
+      },
+      "source": "default"
+    },
+    "material": {
+      "value": "半透明红色与乳白色PETG，底座红色PETG",
+      "source": "default"
+    },
+    "lighting": {
+      "value": "采购优先目标为3mm宽光带/柔性灯条，具体型号待核实；暂不采用5mm灯条。",
+      "source": "user"
+    },
+    "scope": {
+      "value": "按已认可圈距和造型，匹配实际电路并完善可打印结构",
+      "source": "user"
+    },
+    "trunk": {
+      "value": "缩小后的方形树干顶部逐渐弯曲，以相同中空方管和红白拼接连续进入螺旋，不设独立圆弯管",
+      "source": "user"
+    },
+    "lowest_turn": {
+      "value": "底部第一第二圈与上方圈距视觉接近，保持v1认可圈距；球外树身不再缩放。",
+      "source": "user"
+    },
+    "base_proportion": {
+      "value": "随树身等比例缩小圆盘底座",
+      "source": "user"
+    },
+    "geometry_defaults": {
+      "value": {
+        "scale_factor": 0.832042117022246,
+        "vertical_trunk_length_mm": 19.969010808533902,
+        "first_turn_rise_mm": 49.92252702133476,
+        "turns": 4.25,
+        "spiral_start_z_mm": 70.72357994689091,
+        "spiral_phase_deg": 90,
+        "terminal_pitch_mm_per_turn": 72.16202982514595,
+        "upper_coils_rise_mm": 178.88905515978288,
+        "initial_pitch_mm_per_turn": 14.976758106400426,
+        "lower_transition_pitch_mm_per_turn": 54.914779723468236,
+        "target_main_same_angle_pitch_mm": [
+          49.73821527783997,
+          63.2751351181374
+        ]
+      },
+      "source": "default"
+    },
+    "section_shape": {
+      "value": "螺旋为正方形中空截面，顶部等比缩小仍保持正方形",
+      "source": "user"
+    },
+    "height_preservation": {
+      "value": "保留球外可见的原盘旋收尖，切除进入球内的过窄尖端部分，开口直接引光带进入同材质空心球，不开侧孔。",
+      "source": "user"
+    },
+    "rechargeable": {
+      "value": false,
+      "source": "user"
+    },
+    "domestic_sourcing": {
+      "value": "采购零件优先国内可以买到",
+      "source": "user"
+    },
+    "electrical_defaults": {
+      "value": {
+        "input_v": 5,
+        "adapter_current_a": 1,
+        "cct_k": 3000,
+        "light_power_limit_w": 1.5,
+        "controller": "机械开关直接控制灯输出，无MCU"
+      },
+      "source": "default"
+    },
+    "power_implementation": {
+      "value": "仅插电使用，取消电池与充电供电板",
+      "source": "user"
+    },
+    "overall_height_mm": {
+      "value": 317.20239621650256,
+      "source": "default"
+    },
+    "scaling_rule": {
+      "value": "沿用v1树身和底座尺寸，仅加顶部球及贯通接头",
+      "source": "user"
+    },
+    "version_policy": {
+      "value": "Increment integer version for every completed user-visible update; do not increment intermediate repairs within the same update.",
+      "source": "user"
+    },
+    "top_ball": {
+      "value": "保留球外可见的原盘旋收尖，切除进入球内的过窄尖端部分，开口直接引光带进入同材质空心球，不开侧孔。",
+      "source": "user"
+    },
+    "ball_defaults": {
+      "value": {
+        "diameter_mm": 36,
+        "wall_mm": 1.2,
+        "trim_path_length_mm": 12,
+        "cut_tip_square_bore_mm": 3.999997102228843,
+        "trimmed_tip_insertion_mm": 6,
+        "side_window": false,
+        "contour_clearance_per_side_mm": 0.3,
+        "assembly_motion": "follow curved tip with rotation; no straight press"
+      },
+      "source": "default"
+    },
+    "lighting_defaults": {
+      "value": {
+        "input_v": 5,
+        "cct_k": 3000,
+        "power_budget_w": 1.5,
+        "candidate_max_thickness_mm": 1.5,
+        "target_lighted_run_mm": 1400,
+        "target_unlit_lead_mm": 150,
+        "retail_sku": "not_yet_verified"
+      },
+      "source": "default"
+    },
+    "top_ball_contour_fit": {
+      "value": "球口按原树尖端的曲率、方形截面和圆角贴合，保留必要打印间隙，不改变树身、球径或整体高度。",
+      "source": "user"
+    },
+    "light_strip_flexibility": {
+      "value": "用户已找到可随意扭转的软灯带，弯曲能力按用户确认采用，不再作为待解决项；型号、电压、功率、厚度与裁剪间距另行核实。",
+      "source": "user"
+    },
+    "product_version": {
+      "value": "v6",
+      "source": "default"
+    },
+    "v1_tip_variant": {
+      "value": "保留v1原版完整尖端为独立可导出模型，恢复原始坐标，与当前加球版并存；两者是互斥版本，不共同装配。",
+      "source": "user"
+    }
+  },
+  "open_questions": []
+}

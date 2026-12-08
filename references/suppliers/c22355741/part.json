@@ -1,0 +1,95 @@
+{
+  "source": "LCSC",
+  "looked_up_at": "2026-12-07T12:22:41.885Z",
+  "lcsc_code": "C22355741",
+  "manufacturer": "SOFNG(硕方)",
+  "manufacturer_part_number": "SS-12D00-G3",
+  "description": "大型拨动开关",
+  "category": "滑动开关",
+  "package": "Through Hole-3P,8.8x3.9mm",
+  "jlcpcb_part_class": "extended",
+  "parameters": {
+    "Current Rating": "500mA",
+    "Mounting Type": "Through Hole",
+    "Circuit": "SPDT",
+    "Switch Height": "7.2mm",
+    "Voltage Rating": "24V",
+    "Length": "8.8mm",
+    "Width": "3.9mm",
+    "Actuator Color": "Black",
+    "Contact Material": "Brass",
+    "Termination Style": "PC Pin"
+  },
+  "lcsc_stock": 19295,
+  "price_breaks": [
+    {
+      "quantity": 1,
+      "unitPrice": 0.2892,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.2316,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.2028,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.1812,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.1639,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.154,
+      "currency": "CNY"
+    },
+    {
+      "quantity": 1,
+      "unitPrice": 0.0479,
+      "currency": "USD"
+    },
+    {
+      "quantity": 10,
+      "unitPrice": 0.0384,
+      "currency": "USD"
+    },
+    {
+      "quantity": 30,
+      "unitPrice": 0.0336,
+      "currency": "USD"
+    },
+    {
+      "quantity": 100,
+      "unitPrice": 0.03,
+      "currency": "USD"
+    },
+    {
+      "quantity": 500,
+      "unitPrice": 0.0272,
+      "currency": "USD"
+    },
+    {
+      "quantity": 1000,
+      "unitPrice": 0.0255,
+      "currency": "USD"
+    }
+  ],
+  "product_url": "https://item.szlcsc.com/23787622.html",
+  "datasheet_url": "https://datasheet.lcsc.com/datasheet/pdf/7357551f1ab94cd5763cc9d7033faef8.pdf?productCode=C22355741",
+  "datasheet_file": "references/suppliers/c22355741/c22355741-datasheet.pdf",
+  "datasheet_markdown": "references/suppliers/c22355741/c22355741-datasheet.md",
+  "datasheet_sha256": "c7b840388e60f1b7d9eb08eb9896e40034acf26685ef8eb5490cb0f53b718fd2",
+  "datasheet_language": "mixed",
+  "datasheet_pages": 1,
+  "datasheet_scanned": false,
+  "datasheet_parser": "poppler-layout@1.1"
+}

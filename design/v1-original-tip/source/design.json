@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "units": "mm",
+  "coordinateFrame": "makit-world-z-up",
+  "targets": [
+    {
+      "id": "original_tip",
+      "label": "original_tip",
+      "cells": [
+        {
+          "id": "original_tip",
+          "target": "original_tip",
+          "order": 0,
+          "path": "design/v1-original-tip/source/parts/original_tip/000-original_tip.py",
+          "sha256": "5fb6bdad8ae1240b9d04cf7cbecf91fa453fb527a47077632f05ba81638f3f5b"
+        }
+      ],
+      "dependencies": []
+    }
+  ],
+  "objects": [
+    {
+      "id": "tip_v1_original",
+      "target": "original_tip",
+      "label": "v1 原版完整尖端",
+      "material": "petg",
+      "process": "fdm",
+      "printUp": [
+        -0.114099,
+        0.74691,
+        0.655063
+      ],
+      "kind": "generated",
+      "shapeHash": "00660d4e99f410609524fa519b046e232c0f2a6a9642e50f64ae3a1b3f2af9da",
+      "transform": {
+        "positionMm": [
+          0,
+          0,
+          0
+        ],
+        "rotationDeg": [
+          0,
+          0,
+          0
+        ],
+        "rotationOrder": "XYZ",
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "datums": []
+    }
+  ],
+  "assets": [],
+  "fits": [],
+  "updatedAt": "2026-12-07T14:07:36.662Z",
+  "parameters": {
+    "original_tip": {
+      "overall_height_mm": 300,
+      "turns": 4.25,
+      "spiral_phase_deg": 90,
+      "tube_wall": 1.2,
+      "joint_length": 5,
+      "joint_clearance": 0.3,
+      "stem_blend_fraction": 0.12,
+      "segment_index": 31
+    }
+  }
+}
