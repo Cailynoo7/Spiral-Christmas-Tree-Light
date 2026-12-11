@@ -89,7 +89,7 @@
     {
       "id": "printed_top_ball",
       "role": "enclosure",
-      "name": "v3 PETG hollow globe,36mm OD,1.2mm wall,matched curved square tip opening",
+      "name": "PETG hollow globe,36mm OD,1.2mm wall,matched curved square tip opening",
       "quantity": 1,
       "source": "default",
       "selection_reason": "球口按原树尖端的曲率、方形截面和圆角贴合，保留必要打印间隙，不改变树身、球径或整体高度。"

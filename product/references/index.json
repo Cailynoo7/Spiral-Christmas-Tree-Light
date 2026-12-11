@@ -2,34 +2,6 @@
   "schemaVersion": 1,
   "entries": [
     {
-      "file": "09596096b0b8e82cb8b02d17aebff890.md",
-      "sha256": "70bcbdeaa9427ad07fd1b62493c8b8ed6d76f907a5f6bfceb95f9d0409917239",
-      "bytes": 35702,
-      "addedAt": "2026-12-07T12:08:48.362Z",
-      "share": false
-    },
-    {
-      "file": "09596096b0b8e82cb8b02d17aebff890.pdf",
-      "sha256": "62d0646b190c8dcf12cf7d0e0829d23e00b7fc0554be6425e67c3808fc6c4f4e",
-      "bytes": 352173,
-      "addedAt": "2026-12-07T12:08:48.363Z",
-      "share": false
-    },
-    {
-      "file": "17890913965746693.md",
-      "sha256": "a6bc304fd861bc3889a2699871284c8caa69879c233b6e006f49a651610f8cf0",
-      "bytes": 6424,
-      "addedAt": "2026-12-07T12:09:58.772Z",
-      "share": false
-    },
-    {
-      "file": "17890913965746693.pdf",
-      "sha256": "a617fb5d6e048e58c886f7d27c8558fb5a3438c5977b53b3fd53819488fcab63",
-      "bytes": 139677,
-      "addedAt": "2026-12-07T12:09:58.772Z",
-      "share": false
-    },
-    {
       "file": "17890913966162205.md",
       "sha256": "588be9a789310c91598f777edb62ea7ae327da28f39f50819faa74e2c436215f",
       "bytes": 6568,
@@ -44,94 +16,10 @@
       "share": false
     },
     {
-      "file": "dfr0559-cn3165-solar-power-manager-module-dimension-v1-1.md",
-      "sha256": "d100c177864627f08b535cf3aec004af5deba4fe94323c22d9509c3d85bbaf0a",
-      "bytes": 599,
-      "addedAt": "2026-12-07T12:21:56.323Z",
-      "share": false
-    },
-    {
-      "file": "dfr0559-cn3165-solar-power-manager-module-dimension-v1-1.pdf",
-      "sha256": "9c516422657f584efe77526772a8d980ad63532c51541f0a98f1fb37f4f25d27",
-      "bytes": 70405,
-      "addedAt": "2026-12-07T12:21:56.325Z",
-      "share": false
-    },
-    {
-      "file": "dfr0559-cn3165-solar-power-manager-module-layout-v1-1.md",
-      "sha256": "d0ece3ba4295241e75285e4804247bad21e38231928cf46f5da83633e0a4574a",
-      "bytes": 593,
-      "addedAt": "2026-12-07T12:21:56.325Z",
-      "share": false
-    },
-    {
-      "file": "dfr0559-cn3165-solar-power-manager-module-layout-v1-1.pdf",
-      "sha256": "90036fc68a28d262d13d5855488a6217687ed3c7312a35eb85796dd3cf2650df",
-      "bytes": 66427,
-      "addedAt": "2026-12-07T12:21:56.325Z",
-      "share": false
-    },
-    {
-      "file": "dfr0559-cn3165-solar-power-manager-module-schematics-v1-1.md",
-      "sha256": "46b34955d99ecfcfdd96346109470f7cccfb09a2b06417a08229de16642878ad",
-      "bytes": 601,
-      "addedAt": "2026-12-07T12:21:56.326Z",
-      "share": false
-    },
-    {
-      "file": "dfr0559-cn3165-solar-power-manager-module-schematics-v1-1.pdf",
-      "sha256": "05714662002164611ca6162b4356724973a3fe25556698fbed272d903c479c89",
-      "bytes": 628582,
-      "addedAt": "2026-12-07T12:21:56.327Z",
-      "share": false
-    },
-    {
-      "file": "dfr1026-back-03.jpg",
-      "sha256": "5518c842de6ec4f35d3bd791335df89a05858e94be7156a04a4f12586e870acb",
-      "bytes": 228365,
-      "addedAt": "2026-12-07T12:08:14.190Z",
-      "share": false
-    },
-    {
-      "file": "dfr1026-dim-02.jpg",
-      "sha256": "8af95c46be783aaffec29215ebd842017fed831ce3520fd35d9a08778be36e2f",
-      "bytes": 134810,
-      "addedAt": "2026-12-07T12:07:59.067Z",
-      "share": false
-    },
-    {
       "file": "generated/exec-8513e73f-0c64-43d7-9721-4df691d2bc36.png",
       "sha256": "4298637dbe60542d9048c90767916b2f3a5b6f72ccec9ca93203cb52786e5b8d",
       "bytes": 1594707,
       "addedAt": "2026-12-08T03:55:47.386Z",
-      "share": false
-    },
-    {
-      "file": "generated/exec-b8a8e6da-74db-4674-afd4-21b81d6b2220.png",
-      "sha256": "d72e4d188c12de9d810cebd209eb46ddf365dfa6e75f0809680613f5f30653c8",
-      "bytes": 1612237,
-      "addedAt": "2026-12-07T14:18:17.582Z",
-      "share": false
-    },
-    {
-      "file": "generated/exec-f4ff2ea7-7a16-4338-aae7-5702f061d414.png",
-      "sha256": "123cc5657663a8f4665330af35ec143ee619db7e68f3e48d87908226281fc813",
-      "bytes": 1672929,
-      "addedAt": "2026-12-07T14:12:10.407Z",
-      "share": false
-    },
-    {
-      "file": "lipo-battery-lp604260-3-7v-2000mah.md",
-      "sha256": "f9065196335cc3840da6cb59aa894eaa71a8f3df3879125da0324dc63bef7bae",
-      "bytes": 15884,
-      "addedAt": "2026-12-07T12:21:24.678Z",
-      "share": false
-    },
-    {
-      "file": "lipo-battery-lp604260-3-7v-2000mah.pdf",
-      "sha256": "8bbce52f41baf150abfef3a9dd2d08b7409b0bf06c367f5a0dfb8b267387eba3",
-      "bytes": 292089,
-      "addedAt": "2026-12-07T12:21:24.678Z",
       "share": false
     },
     {
@@ -153,48 +41,6 @@
       "sha256": "89a44883e6c2b3bded4a29bc3cdd092dd7684a4acd03d11119b14f994b0c588b",
       "bytes": 47579,
       "addedAt": "2026-12-07T13:40:35.461Z",
-      "share": false
-    },
-    {
-      "file": "versions/v2-source.zip",
-      "sha256": "9ebc56654dea27e7e6266d643ebca5a1c6f74e933a97adbe6dfc38898fd1eac6",
-      "bytes": 51719,
-      "addedAt": "2026-12-07T13:57:26.496Z",
-      "share": false
-    },
-    {
-      "file": "versions/v3-source.zip",
-      "sha256": "498816cb6d1649d075cbebabf4390bdba26634806a69d181a2f2701d28848ecc",
-      "bytes": 52159,
-      "addedAt": "2026-12-07T14:03:14.492Z",
-      "share": false
-    },
-    {
-      "file": "versions/v4-source.zip",
-      "sha256": "69f873cc6d84a7980831452c418b74be39a6d0e160e84539680ccf659716d7f6",
-      "bytes": 57367,
-      "addedAt": "2026-12-07T14:08:54.262Z",
-      "share": false
-    },
-    {
-      "file": "versions/v5-source.zip",
-      "sha256": "8283328a05cea59b9d820ceed59b1ad2e0ea91ab4e1f3b650263129bdace66dd",
-      "bytes": 1509799,
-      "addedAt": "2026-12-07T14:13:02.195Z",
-      "share": false
-    },
-    {
-      "file": "versions/v6-source.zip",
-      "sha256": "ad7ce8821c3ea79ed46463ef9ede859f17a6f49ba4854efcf033e719091b66c4",
-      "bytes": 1423334,
-      "addedAt": "2026-12-07T14:18:38.615Z",
-      "share": false
-    },
-    {
-      "file": "versions/v7-source.zip",
-      "sha256": "7704e3345d2f7c57be7c8227fd0a3f2db334d4a6337d0f03f9b3a5065a67d618",
-      "bytes": 1398085,
-      "addedAt": "2026-12-08T03:55:47.390Z",
       "share": false
     }
   ]

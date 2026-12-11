@@ -1,5 +1,5 @@
 {
-  "current_version": "v7",
+  "current_version": "v8",
   "policy": "每次用户可见更新完成后版本号递增，修复同一更新内的构建问题不单独递增。",
   "versions": [
     {
@@ -9,69 +9,16 @@
       "source_archive": "product/references/versions/v1-source.zip"
     },
     {
-      "version": "v2",
-      "cad_revision": "30cb351dcfc7c0be00a5c365920a5bcbf647477ced7aea2b1c3e093c3fca45a4",
-      "description": "v2：原收尖隐藏末端截去12mm，4mm方孔直通Ø36mm同材质空心球；总高约317.20mm。",
-      "overall_height_mm": 317.20239621650256,
-      "source_archive": "product/references/versions/v2-source.zip"
-    },
-    {
-      "version": "v3",
+      "version": "v8",
       "cad_revision": "1fd38bde86fa66f5367466b41c9f61f85982b7a52115dafa098b929788a7b2b3",
-      "description": "球口按原树尖端的曲率、方形截面和圆角贴合，保留必要打印间隙，不改变树身、球径或整体高度。",
-      "overall_height_mm": 317.20239621650256,
-      "source_archive": "product/references/versions/v3-source.zip"
-    },
-    {
-      "version": "v4",
-      "cad_revision": "1fd38bde86fa66f5367466b41c9f61f85982b7a52115dafa098b929788a7b2b3",
-      "description": "v4新增独立v1原版尖端，坐标恢复，主树灯v3几何保持不变。",
+      "description": "清理被替代的封面、版本快照和已取消的充电电池资料；保留当前模型、现用封面、v1基准备份及独立完整尖端。",
       "variant_designs": [
         {
           "design_id": "v1-original-tip",
           "cad_revision": "68673d1ce03465de2e1fe2906660858fd0519980a23cd9fb5dfdc534139fa288"
         }
       ],
-      "source_archive": "product/references/versions/v4-source.zip"
-    },
-    {
-      "version": "v5",
-      "cad_revision": "1fd38bde86fa66f5367466b41c9f61f85982b7a52115dafa098b929788a7b2b3",
-      "description": "v5：新增4:3暖白亮灯封面效果图，CAD模型沿用v4；v1原版完整尖端仍可独立导出。",
-      "variant_designs": [
-        {
-          "design_id": "v1-original-tip",
-          "cad_revision": "68673d1ce03465de2e1fe2906660858fd0519980a23cd9fb5dfdc534139fa288"
-        }
-      ],
-      "cover": "product/gallery/cover-v5.png",
-      "source_archive": "product/references/versions/v5-source.zip"
-    },
-    {
-      "version": "v6",
-      "cad_revision": "1fd38bde86fa66f5367466b41c9f61f85982b7a52115dafa098b929788a7b2b3",
-      "description": "v6：按实际CAD正视图重新生成4:3暖白亮灯封面，保留原氛围，纠正上一版俯视透视与螺旋轮廓；三维模型不变。",
-      "variant_designs": [
-        {
-          "design_id": "v1-original-tip",
-          "cad_revision": "68673d1ce03465de2e1fe2906660858fd0519980a23cd9fb5dfdc534139fa288"
-        }
-      ],
-      "cover": "product/gallery/cover-v6.png",
-      "source_archive": "product/references/versions/v6-source.zip"
-    },
-    {
-      "version": "v7",
-      "cad_revision": "1fd38bde86fa66f5367466b41c9f61f85982b7a52115dafa098b929788a7b2b3",
-      "description": "v7：以实际CAD右视图为基准，水平旋转90度生成4:3暖白亮灯封面，沿用暖色深背景氛围；CAD几何不变。",
-      "variant_designs": [
-        {
-          "design_id": "v1-original-tip",
-          "cad_revision": "68673d1ce03465de2e1fe2906660858fd0519980a23cd9fb5dfdc534139fa288"
-        }
-      ],
-      "cover": "product/gallery/cover-v7.png",
-      "source_archive": "product/references/versions/v7-source.zip"
+      "cover": "product/gallery/cover-v7.png"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "version": 2,
   "artifact_level": "assembly",
   "deliverable_intent": "printable_part",
-  "summary": "v4 retains v3 lamp and adds independently exportable original v1 tip at its original coordinates; mutually exclusive overlay, not assembled together.",
+  "summary": "Spiral lamp with a contour-matched hollow top globe, plus an independently exportable original v1 tip at its original coordinates; the tips are mutually exclusive alternatives.",
   "required_interfaces": [
     {
       "id": "tube_joint",
